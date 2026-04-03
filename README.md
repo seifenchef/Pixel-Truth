@@ -1,7 +1,7 @@
 # Pixel-Truth
 Stop the "Homeopathic 2K; 4K; 8K" Scam.
 The Problem
-Modern streaming is often a "placebo." 
+Modern streaming (or SAT transmission) is often a "placebo." 
 While the container says 3840 x 2160 pixels e.g., the actual/real information density is frequently decimated by aggressive compression (Overcompressed). 
 Consumers pay for a full bottle but receive only a diluted fraction of the visual "active ingredient."
 Method: (Technical Logic)
